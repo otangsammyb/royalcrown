@@ -1,0 +1,6 @@
+{
+  "name": "RoyalCrown",
+  "description": "RoyalCrown Bespoke Barbershop & Grooming Atelier — Precision shaves, editorial lookbook showcase, and chair reservations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

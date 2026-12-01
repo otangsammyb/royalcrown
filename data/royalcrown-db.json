@@ -1,0 +1,57 @@
+{
+  "artworks": [
+    {
+      "id": "seed-high-skin-fade",
+      "title": "Architectural High Skin Fade",
+      "category": "Skin Fade",
+      "barber": "Marcus Vance",
+      "durationMins": 45,
+      "bladeNotes": "Zero-gap foil transition with crisp temple geometry, natural crown texture, and razor-finished nape taper.",
+      "imageUrl": "/src/assets/images/cut_precision_fade_1796161750998.jpg",
+      "appreciations": 38,
+      "featured": true,
+      "isSeeded": true,
+      "createdAt": "2026-11-28T16:30:00.000Z"
+    },
+    {
+      "id": "seed-hot-towel-shave",
+      "title": "Savile Hot Towel Straight Shave",
+      "category": "Straight-Razor Shave",
+      "barber": "Julian Sterling",
+      "durationMins": 45,
+      "bladeNotes": "Three-pass Japanese Feather single-blade ritual with cedarwood lather, eucalyptus steam towels, and cold alum seal.",
+      "imageUrl": "/src/assets/images/cut_razor_shave_1796161751585.jpg",
+      "appreciations": 52,
+      "featured": false,
+      "isSeeded": true,
+      "createdAt": "2026-11-27T14:15:00.000Z"
+    },
+    {
+      "id": "seed-beard-sculpt",
+      "title": "Tailored Beard & Classic Side Part",
+      "category": "Beard Sculpt",
+      "barber": "Darius Thorne",
+      "durationMins": 60,
+      "bladeNotes": "Scissor-over-comb crown graduation paired with a razor-defined cheek contour and cold-pressed argan conditioning.",
+      "imageUrl": "/src/assets/images/cut_beard_sculpt_1796161751139.jpg",
+      "appreciations": 41,
+      "featured": false,
+      "isSeeded": true,
+      "createdAt": "2026-11-26T11:45:00.000Z"
+    },
+    {
+      "id": "seed-textured-crop",
+      "title": "Textured French Crop & Razor Line",
+      "category": "Line-Up & Design",
+      "barber": "Rafael Costa",
+      "durationMins": 45,
+      "bladeNotes": "Point-cut fringe texture, seamless low drop taper, and subtle straight-razor temple accent finished with matte clay.",
+      "imageUrl": "/src/assets/images/cut_textured_crop_1796161752555.jpg",
+      "appreciations": 29,
+      "featured": false,
+      "isSeeded": true,
+      "createdAt": "2026-11-25T17:10:00.000Z"
+    }
+  ],
+  "bookings": []
+}
